@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hello world! 👋
+
+Let me introduce myself: my name is Coralie and I recently graduated university with a degree in theoretical physics.
+
+I am interested in getting into quantitative trading (you can check out my LinkedIn [here](https://link-url-here.org](https://www.linkedin.com/in/coralie-rosalind-69250615b/ )).  I generally love to collaborate on any kind of fun or interesting projects, so feel free to reach out with anything!
+
+My latest project is [GradAerobics](https://gradaerobics.pages.dev/), a free mental aerobics and online assessment training platform.  It is my hope that this platform will help to level the playing field for corporate applications, since so much of assessment practise is stuck behind a paywall.  The website is still a work in progress though, so stay tuned! ;)
 
 <!--
 **coralieroz/coralieroz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
